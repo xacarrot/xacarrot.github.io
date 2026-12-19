@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="글로벌 경제 흐름과 한국 증시 주도 테마를 읽는 ECONOMY INSIGHT">
+  <title>ECONOMY INSIGHT</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">EI</span><span>ECONOMY <b>INSIGHT</b></span></a>
+    <span class="live"><i></i> DAILY MARKET BRIEF</span>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">MARKET INTELLIGENCE · KOREA</div>
+      <h1>시장의 흐름을 읽고<br><em>기회를 먼저 봅니다.</em></h1>
+      <p>글로벌 경제 뉴스부터 한국 증시의 주도 테마까지, 핵심만 깊이 있게.</p>
+      <div class="hero-meta"><span id="today">오늘의 브리핑</span><span id="updated">데이터 확인 중</span></div>
+    </section>
+
+    <nav class="tabs" aria-label="브리핑 선택">
+      <button class="tab active" data-kind="morning">☀️ 오전 브리핑</button>
+      <button class="tab" data-kind="closing">🌆 장 마감 브리핑</button>
+    </nav>
+
+    <section class="stats" id="market-stats">
+      <div class="stat"><small>KOSPI</small><strong>—</strong><span>지수 데이터 대기</span></div>
+      <div class="stat"><small>KOSDAQ</small><strong>—</strong><span>지수 데이터 대기</span></div>
+      <div class="stat"><small>USD/KRW</small><strong>—</strong><span>환율 데이터 대기</span></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><div class="eyebrow">TOP STORIES</div><h2>오늘의 핵심 경제뉴스</h2></div><span class="count" id="news-count">0 ARTICLES</span></div>
+      <div id="news" class="news-list"><div class="empty">브리핑 데이터를 불러오고 있습니다.</div></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><div class="eyebrow">KOREA EQUITY THEMES</div><h2>한국 증시 주도 테마</h2></div></div>
+      <div id="themes" class="theme-grid"><div class="empty">테마 분석 데이터 대기 중</div></div>
+    </section>
+
+    <section class="section two-col">
+      <div>
+        <div class="eyebrow">WHAT TO WATCH</div><h2>시장 체크포인트</h2>
+        <ul id="watchlist" class="watchlist"><li>브리핑 데이터가 업데이트되면 표시됩니다.</li></ul>
+      </div>
+      <div class="note-card">
+        <div class="eyebrow">EDITOR'S NOTE</div>
+        <h3>뉴스보다 중요한 것은<br>자금의 이동입니다.</h3>
+        <p id="editor-note">어떤 재료가 시장의 관심을 끌고, 실제 수급이 어느 업종과 종목으로 이동하는지 중심으로 살펴봅니다.</p>
+      </div>
+    </section>
+
+    <section class="section archive">
+      <div class="section-head"><div><div class="eyebrow">PAST BRIEFINGS</div><h2>브리핑 아카이브</h2></div></div>
+      <div id="archive-list" class="archive-list"><span class="empty">저장된 브리핑이 없습니다.</span></div>
+    </section>
+    <footer><span>ECONOMY INSIGHT</span><span>본 자료는 정보 제공 목적이며 투자 권유가 아닙니다.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
