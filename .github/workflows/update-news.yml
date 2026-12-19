@@ -1,1 +1,13 @@
 
+name: Update Economy Insight news
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 23 * * *" # UTC 기준(한국시간 오전 8시경 예시)
+
+permissions:
+  contents: write
+
+jobs:
+  # 기존 작업 내용 유지
