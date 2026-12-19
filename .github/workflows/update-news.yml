@@ -3,7 +3,8 @@ name: Update Economy Insight news
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 23 * * *"
+    - cron: "0 22 * * *" # KST 07:00 (오전 브리핑)
+    - cron: "0 7 * * *"  # KST 16:00 (장 마감 브리핑)
 
 permissions:
   contents: write
@@ -15,31 +16,206 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Update briefings timestamp
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Collect market, news, themes and archive
         run: |
-          node -e '
-            const fs = require("fs");
-            const p = "data/briefings.json";
-            if (!fs.existsSync(p)) {
-              console.log("data/briefings.json not found, skipping.");
-              process.exit(0);
+          node - <<'EOF'
+          const fs = require("fs");
+          const path = require("path");
+
+          const FILE_PATH = "data/briefings.json";
+          const FEEDS = [
+            { name: "MK 경제", url: "https://www.mk.co.kr/rss/30100004/" },
+            { name: "Hankyung 증권", url: "https://www.hankyung.com/feed/finance" },
+            { name: "CNBC Markets", url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069" }
+          ];
+
+          const THEME_RULES = [
+            { name: "반도체", keywords: ["반도체", "hbm", "파운드리", "d램", "낸드", "chip", "semiconductor"], stocks: ["삼성전자", "SK하이닉스", "한미반도체"] },
+            { name: "AI", keywords: ["ai", "인공지능", "엔비디아", "데이터센터", "gpu", "llm", "전력"], stocks: ["SK하이닉스", "HD현대일렉트릭", "네이버"] },
+            { name: "자동차", keywords: ["자동차", "전기차", "하이브리드", "관세", "ev", "auto"], stocks: ["현대차", "기아", "현대모비스"] },
+            { name: "조선", keywords: ["조선", "선박", "lng", "수주", "함정", "shipbuilding"], stocks: ["HD한국조선해양", "HD현대중공업", "한화오션"] }
+          ];
+
+          function kstParts(date = new Date()) {
+            const kst = new Date(date.getTime() + 9 * 3600 * 1000);
+            const iso = kst.toISOString();
+            return {
+              date: iso.slice(0, 10),
+              hour: kst.getUTCHours(),
+              timeStr: iso.slice(11, 16),
+              md: `${iso.slice(5, 7)}.${iso.slice(8, 10)}`,
+              isoKst: iso.slice(0, 19) + "+09:00"
+            };
+          }
+
+          function decodeXml(str = "") {
+            return str
+              .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+              .replace(/&amp;/g, "&")
+              .replace(/&lt;/g, "<")
+              .replace(/&gt;/g, ">")
+              .replace(/&quot;/g, '"')
+              .replace(/&#39;/g, "'")
+              .trim();
+          }
+
+          async function fetchText(url) {
+            const ctrl = new AbortController();
+            const timer = setTimeout(() => ctrl.abort(), 8000);
+            try {
+              const res = await fetch(url, {
+                signal: ctrl.signal,
+                headers: { "User-Agent": "Mozilla/5.0 EconomyInsightBot/1.0" }
+              });
+              if (!res.ok) throw new Error(`HTTP ${res.status}`);
+              return await res.text();
+            } finally {
+              clearTimeout(timer);
             }
-            const raw = JSON.parse(fs.readFileSync(p, "utf8"));
-            const now = new Date().toISOString();
-            if (Array.isArray(raw.briefings) && raw.briefings[0]) {
-              const item = raw.briefings[0];
-              for (const k of ["morning", "closing"]) {
-                if (item[k]) item[k].updated_at = now;
+          }
+
+          async function fetchQuote(symbol) {
+            try {
+              const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=5d&interval=1d`;
+              const raw = await fetchText(url);
+              const json = JSON.parse(raw);
+              const meta = json?.chart?.result?.[0]?.meta;
+              const price = meta?.regularMarketPrice;
+              const prev = meta?.chartPreviousClose ?? meta?.previousClose;
+              if (typeof price !== "number") return null;
+              const diff = typeof prev === "number" && prev !== 0 ? ((price - prev) / prev) * 100 : null;
+              const arrow = diff !== null ? (diff > 0 ? "▲" : diff < 0 ? "▼" : "") : "";
+              const valStr = price.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+              return diff !== null ? `${valStr} (${arrow}${Math.abs(diff).toFixed(2)}%)` : valStr;
+            } catch {
+              return null;
+            }
+          }
+
+          function parseRss(xml, sourceName, md, fallbackTime) {
+            const items = [...xml.matchAll(/<item[\s\S]*?<\/item>/gi)].map(m => m[0]);
+            return items.slice(0, 5).map(block => {
+              const title = decodeXml((block.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || ""));
+              const link = decodeXml((block.match(/<link[^>]*>([\s\S]*?)<\/link>/i)?.[1] || ""));
+              return {
+                title,
+                source: sourceName,
+                time: `${md} ${fallbackTime}`,
+                published: new Date().toISOString(),
+                url: link || "https://xacarrot.github.io/"
+              };
+            }).filter(n => n.title && /^https?:\/\//.test(n.url));
+          }
+
+          function buildThemes(news) {
+            const corpus = news.map(n => n.title.toLowerCase()).join(" ");
+            return THEME_RULES.map(rule => {
+              const hits = rule.keywords.filter(k => corpus.includes(k)).length;
+              return {
+                name: rule.name,
+                status: hits >= 2 ? "강세·주목" : hits === 1 ? "관찰" : "보합",
+                reason: hits > 0
+                  ? `관련 헤드라인 ${hits}건 포착 — 수급 및 정책 모멘텀 점검`
+                  : "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+                stocks: rule.stocks
+              };
+            });
+          }
+
+          (async () => {
+            const now = kstParts();
+            const slot = now.hour < 12 ? "morning" : "closing";
+
+            let store = { briefings: [] };
+            if (fs.existsSync(FILE_PATH)) {
+              try {
+                store = JSON.parse(fs.readFileSync(FILE_PATH, "utf8"));
+                if (!Array.isArray(store.briefings)) store.briefings = [];
+              } catch {
+                store = { briefings: [] };
               }
             }
-            fs.writeFileSync(p, JSON.stringify(raw, null, 2) + "\n", "utf8");
-          '
 
-      - name: Commit changes if any
+            let entry = store.briefings.find(b => b.date === now.date);
+            if (!entry) {
+              entry = { date: now.date };
+              store.briefings.unshift(entry);
+            }
+
+            const prevSlot = entry[slot] || store.briefings[1]?.[slot] || store.briefings[0]?.closing || {};
+            const prevItems = Array.isArray(prevSlot.market?.items) ? prevSlot.market.items : [];
+            const findPrev = label => prevItems.find(i => i.label === label)?.value || "—";
+
+            const [kospi, kosdaq, usdkrw] = await Promise.all([
+              fetchQuote("^KS11"),
+              fetchQuote("^KQ11"),
+              fetchQuote("KRW=X")
+            ]);
+
+            const collectedNews = [];
+            for (const feed of FEEDS) {
+              try {
+                const xml = await fetchText(feed.url);
+                collectedNews.push(...parseRss(xml, feed.name, now.md, now.timeStr));
+              } catch (e) {
+                console.log(`Feed skip (${feed.name}): ${e.message}`);
+              }
+            }
+
+            const dedupNews = [];
+            const seen = new Set();
+            for (const item of collectedNews) {
+              const key = item.title.slice(0, 30);
+              if (!seen.has(key)) {
+                seen.add(key);
+                dedupNews.push(item);
+              }
+              if (dedupNews.length >= 10) break;
+            }
+
+            const news = dedupNews.length ? dedupNews : (prevSlot.news || []);
+            const themes = buildThemes(news);
+
+            entry[slot] = {
+              updated_at: now.isoKst,
+              market: {
+                items: [
+                  { label: "KOSPI", value: kospi ?? findPrev("KOSPI") },
+                  { label: "KOSDAQ", value: kosdaq ?? findPrev("KOSDAQ") },
+                  { label: "USD/KRW", value: usdkrw ?? findPrev("USD/KRW") }
+                ],
+                as_of: `${now.date.replaceAll("-", ".")} ${now.timeStr} KST 기준`
+              },
+              news,
+              themes,
+              watchlist: [
+                "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+                "USD/KRW 환율 레벨 및 수출주 마진 영향",
+                "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+              ],
+              editor_note: slot === "morning"
+                ? "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+                : "장 마감 기준 지수·테마 수급과 다음 거래일 체크포인트를 정리했습니다."
+            };
+
+            store.briefings.sort((a, b) => b.date.localeCompare(a.date));
+            store.briefings = store.briefings.slice(0, 90);
+
+            fs.mkdirSync(path.dirname(FILE_PATH), { recursive: true });
+            fs.writeFileSync(FILE_PATH, JSON.stringify(store, null, 2) + "\n", "utf8");
+          })();
+          EOF
+
+      - name: Commit and push updated briefings
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add data/briefings.json
           if ! git diff --staged --quiet; then
             git commit -m "chore: update economy briefings"
             git push
