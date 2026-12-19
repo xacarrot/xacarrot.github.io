@@ -1,13 +1,46 @@
-
 name: Update Economy Insight news
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 23 * * *" # UTC 기준(한국시간 오전 8시경 예시)
+    - cron: "0 23 * * *"
 
 permissions:
   contents: write
 
 jobs:
-  # 기존 작업 내용 유지
+  update-briefings:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update briefings timestamp
+        run: |
+          node -e '
+            const fs = require("fs");
+            const p = "data/briefings.json";
+            if (!fs.existsSync(p)) {
+              console.log("data/briefings.json not found, skipping.");
+              process.exit(0);
+            }
+            const raw = JSON.parse(fs.readFileSync(p, "utf8"));
+            const now = new Date().toISOString();
+            if (Array.isArray(raw.briefings) && raw.briefings[0]) {
+              const item = raw.briefings[0];
+              for (const k of ["morning", "closing"]) {
+                if (item[k]) item[k].updated_at = now;
+              }
+            }
+            fs.writeFileSync(p, JSON.stringify(raw, null, 2) + "\n", "utf8");
+          '
+
+      - name: Commit changes if any
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update economy briefings"
+            git push
+          fi
