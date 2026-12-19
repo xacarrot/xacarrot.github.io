@@ -1,6 +1,149 @@
 {
   "briefings": [
     {
+      "date": "2026-12-20",
+      "morning": {
+        "updated_at": "2026-12-20T07:27:59+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "DOW",
+              "value": "49,574.63 (▲1.19%)"
+            },
+            {
+              "label": "NASDAQ",
+              "value": "24,888.18 (▲5.51%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,347.00 (▲1.79%)"
+            }
+          ],
+          "as_of": "2026.12.20 07:27 KST 기준"
+        },
+        "news": [
+          {
+            "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+]",
+            "source": "Hankyung 증권",
+            "time": "12.20 07:27",
+            "published": "2026-12-19T22:28:03.067Z",
+            "url": "https://www.hankyung.com/article/2026121904797"
+          },
+          {
+            "title": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]",
+            "source": "Hankyung 증권",
+            "time": "12.20 07:27",
+            "published": "2026-12-19T22:28:03.067Z",
+            "url": "https://www.hankyung.com/article/2026121893046"
+          },
+          {
+            "title": "비트코인 폭락에 투자자 '비명'…평가손실 538조 넘었다",
+            "source": "Hankyung 증권",
+            "time": "12.20 07:27",
+            "published": "2026-12-19T22:28:03.067Z",
+            "url": "https://www.hankyung.com/article/2026121904007"
+          },
+          {
+            "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
+            "source": "Hankyung 증권",
+            "time": "12.20 07:27",
+            "published": "2026-12-19T22:28:03.067Z",
+            "url": "https://www.hankyung.com/article/2026121893846"
+          },
+          {
+            "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
+            "source": "Hankyung 증권",
+            "time": "12.20 07:27",
+            "published": "2026-12-19T22:28:03.067Z",
+            "url": "https://www.hankyung.com/article/2026121902957"
+          },
+          {
+            "title": "The resilient S&P 500 is about to pull off a feat this year that it&apos;s never done before",
+            "source": "CNBC Markets",
+            "time": "12.20 07:27",
+            "published": "2026-12-19T22:28:03.322Z",
+            "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html"
+          },
+          {
+            "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
+            "source": "CNBC Markets",
+            "time": "12.20 07:27",
+            "published": "2026-12-19T22:28:03.322Z",
+            "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html"
+          },
+          {
+            "title": "Apple is showing early signs of a longer-term comeback. What the charts say",
+            "source": "CNBC Markets",
+            "time": "12.20 07:27",
+            "published": "2026-12-19T22:28:03.322Z",
+            "url": "https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html"
+          },
+          {
+            "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
+            "source": "CNBC Markets",
+            "time": "12.20 07:27",
+            "published": "2026-12-19T22:28:03.322Z",
+            "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html"
+          },
+          {
+            "title": "Constellation Energy is more than an AI power play. Why I&apos;m buying the stock",
+            "source": "CNBC Markets",
+            "time": "12.20 07:27",
+            "published": "2026-12-19T22:28:03.322Z",
+            "url": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      }
+    },
+    {
       "date": "2026-12-19",
       "closing": {
         "updated_at": "2026-12-19T21:03:08+09:00",
