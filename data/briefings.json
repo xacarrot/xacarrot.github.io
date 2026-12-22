@@ -1,6 +1,149 @@
 {
   "briefings": [
     {
+      "date": "2026-12-23",
+      "morning": {
+        "updated_at": "2026-12-23T07:37:50+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "DOW",
+              "value": "49,781.23 (▲4.33%)"
+            },
+            {
+              "label": "NASDAQ",
+              "value": "24,745.98 (▲7.10%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,336.74 (▼0.31%)"
+            }
+          ],
+          "as_of": "2026.12.23 07:37 KST 기준"
+        },
+        "news": [
+          {
+            "title": "'AI 투자'가 바꾸는 산업지도…다음 수혜 산업 분석해보니",
+            "source": "Hankyung 증권",
+            "time": "12.23 07:37",
+            "published": "2026-12-22T22:37:54.365Z",
+            "url": "https://www.hankyung.com/article/202612225692i"
+          },
+          {
+            "title": "\"공포에 팔면 손실 확정\"…코스피 7500 전망한 전문가 조언 [2027 증시를 묻다]",
+            "source": "Hankyung 증권",
+            "time": "12.23 07:37",
+            "published": "2026-12-22T22:37:54.365Z",
+            "url": "https://www.hankyung.com/article/2026121506776"
+          },
+          {
+            "title": "코스피 하락 뚫은 화학주…\"바닥 쳤다\" vs \"상승 여력 제한\" [종목+]",
+            "source": "Hankyung 증권",
+            "time": "12.23 07:37",
+            "published": "2026-12-22T22:37:54.365Z",
+            "url": "https://www.hankyung.com/article/2026122257106"
+          },
+          {
+            "title": "표지 장식했는데 \"망했다\"…개미들이 떠올린 '섬뜩한 저주'",
+            "source": "Hankyung 증권",
+            "time": "12.23 07:37",
+            "published": "2026-12-22T22:37:54.365Z",
+            "url": "https://www.hankyung.com/article/2026122261211"
+          },
+          {
+            "title": "2030 잡아 실적 뛴 '오설록' [한경 프리미엄9 TODAY]",
+            "source": "Hankyung 증권",
+            "time": "12.23 07:37",
+            "published": "2026-12-22T22:37:54.365Z",
+            "url": "https://www.hankyung.com/article/2026122261781"
+          },
+          {
+            "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+            "source": "CNBC Markets",
+            "time": "12.23 07:37",
+            "published": "2026-12-22T22:37:54.959Z",
+            "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
+          },
+          {
+            "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+            "source": "CNBC Markets",
+            "time": "12.23 07:37",
+            "published": "2026-12-22T22:37:54.959Z",
+            "url": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html"
+          },
+          {
+            "title": "Nvidia is trading at a steep discount. I&apos;m not passing up this opportunity",
+            "source": "CNBC Markets",
+            "time": "12.23 07:37",
+            "published": "2026-12-22T22:37:54.959Z",
+            "url": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html"
+          },
+          {
+            "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
+            "source": "CNBC Markets",
+            "time": "12.23 07:37",
+            "published": "2026-12-22T22:37:54.959Z",
+            "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html"
+          },
+          {
+            "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
+            "source": "CNBC Markets",
+            "time": "12.23 07:37",
+            "published": "2026-12-22T22:37:54.959Z",
+            "url": "https://www.cnbc.com/2026/12/22/piper-sandler-says-buy-reits-in-2027-to-ride-out-the-bumpy-economy.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      }
+    },
+    {
       "date": "2026-12-22",
       "morning": {
         "updated_at": "2026-12-22T07:37:51+09:00",
