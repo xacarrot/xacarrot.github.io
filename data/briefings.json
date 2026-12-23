@@ -1,6 +1,149 @@
 {
   "briefings": [
     {
+      "date": "2026-12-24",
+      "morning": {
+        "updated_at": "2026-12-24T07:38:20+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "DOW",
+              "value": "50,106.46 (▲4.57%)"
+            },
+            {
+              "label": "NASDAQ",
+              "value": "25,028.96 (▲6.74%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,337.14 (▼1.19%)"
+            }
+          ],
+          "as_of": "2026.12.24 07:38 KST 기준"
+        },
+        "news": [
+          {
+            "title": "미·중 무역휴전 6개월 연장…다우 5만선 탈환 [월가 업&다운]",
+            "source": "Hankyung 증권",
+            "time": "12.24 07:38",
+            "published": "2026-12-23T22:38:25.015Z",
+            "url": "https://www.hankyung.com/article/202612249367i"
+          },
+          {
+            "title": "\"배당락 이후엔 종목장세 온다\"…대형주서 빠진 돈 갈 곳은 [한경우의 돈 되는 데이터]",
+            "source": "Hankyung 증권",
+            "time": "12.24 07:38",
+            "published": "2026-12-23T22:38:25.015Z",
+            "url": "https://www.hankyung.com/article/2026122385116"
+          },
+          {
+            "title": "\"피지컬 AI 이제 시작…로봇發 메모리 수요 폭발한다\" [2027 증시를 묻다]",
+            "source": "Hankyung 증권",
+            "time": "12.24 07:38",
+            "published": "2026-12-23T22:38:25.015Z",
+            "url": "https://www.hankyung.com/article/2026121142246"
+          },
+          {
+            "title": "뉴욕증시, 기술주 강세에 하루 만에 반등…나스닥 1.14% 상승",
+            "source": "Hankyung 증권",
+            "time": "12.24 07:38",
+            "published": "2026-12-23T22:38:25.015Z",
+            "url": "https://www.hankyung.com/article/2026122493467"
+          },
+          {
+            "title": "[포토] 대학생들 '曺 탄핵 규탄'…한강다리 넘어 국회로",
+            "source": "Hankyung 증권",
+            "time": "12.24 07:38",
+            "published": "2026-12-23T22:38:25.015Z",
+            "url": "https://www.hankyung.com/article/2026122391931"
+          },
+          {
+            "title": "Why the S&P 500 and Nvidia could be headed for new lows",
+            "source": "CNBC Markets",
+            "time": "12.24 07:38",
+            "published": "2026-12-23T22:38:25.244Z",
+            "url": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html"
+          },
+          {
+            "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here&apos;s what analysts are saying",
+            "source": "CNBC Markets",
+            "time": "12.24 07:38",
+            "published": "2026-12-23T22:38:25.244Z",
+            "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html"
+          },
+          {
+            "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
+            "source": "CNBC Markets",
+            "time": "12.24 07:38",
+            "published": "2026-12-23T22:38:25.244Z",
+            "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html"
+          },
+          {
+            "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+            "source": "CNBC Markets",
+            "time": "12.24 07:38",
+            "published": "2026-12-23T22:38:25.244Z",
+            "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html"
+          },
+          {
+            "title": "Three analysts just raised their price targets on Disney heading into 2027. Here’s why",
+            "source": "CNBC Markets",
+            "time": "12.24 07:38",
+            "published": "2026-12-23T22:38:25.244Z",
+            "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      }
+    },
+    {
       "date": "2026-12-23",
       "morning": {
         "updated_at": "2026-12-23T07:37:50+09:00",
