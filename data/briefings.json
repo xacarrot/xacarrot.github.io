@@ -141,6 +141,146 @@
           "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
         ],
         "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      },
+      "closing": {
+        "updated_at": "2026-12-23T16:56:39+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "KOSPI",
+              "value": "5,223.44 (▲3.65%)"
+            },
+            {
+              "label": "KOSDAQ",
+              "value": "740.53 (▲1.09%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,338.83 (▼1.06%)"
+            }
+          ],
+          "as_of": "2026.12.23 16:56 KST 기준"
+        },
+        "news": [
+          {
+            "title": "\"고객 챙기다 신용 깎였다\"…'AI 중앙은행' 자처한 엔비디아의 딜레마",
+            "source": "Hankyung 증권",
+            "time": "12.23 16:56",
+            "published": "2026-12-23T07:56:42.459Z",
+            "url": "https://www.hankyung.com/article/202612238483i"
+          },
+          {
+            "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 23일)",
+            "source": "Hankyung 증권",
+            "time": "12.23 16:56",
+            "published": "2026-12-23T07:56:42.459Z",
+            "url": "https://www.hankyung.com/article/202612238460i"
+          },
+          {
+            "title": "셀론텍 \"550억 투자한 남양주 신공장 GMP 적합인정 받아\"",
+            "source": "Hankyung 증권",
+            "time": "12.23 16:56",
+            "published": "2026-12-23T07:56:42.459Z",
+            "url": "https://www.hankyung.com/article/2026122384916"
+          },
+          {
+            "title": "AI 해킹이 되살린 '아날로그 종목'…제록스 2배·코닥 43% 뛰었다",
+            "source": "Hankyung 증권",
+            "time": "12.23 16:56",
+            "published": "2026-12-23T07:56:42.459Z",
+            "url": "https://www.hankyung.com/article/202612238421i"
+          },
+          {
+            "title": "증권사 실적 전망, 20년 중 18년 틀렸다…개미가 믿어야 할 숫자는",
+            "source": "Hankyung 증권",
+            "time": "12.23 16:56",
+            "published": "2026-12-23T07:56:42.459Z",
+            "url": "https://www.hankyung.com/article/202612238436i"
+          },
+          {
+            "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+            "source": "CNBC Markets",
+            "time": "12.23 16:56",
+            "published": "2026-12-23T07:56:42.699Z",
+            "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
+          },
+          {
+            "title": "Wednesday&apos;s big stock stories: What’s likely to move the market in the next trading session",
+            "source": "CNBC Markets",
+            "time": "12.23 16:56",
+            "published": "2026-12-23T07:56:42.699Z",
+            "url": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+          },
+          {
+            "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+            "source": "CNBC Markets",
+            "time": "12.23 16:56",
+            "published": "2026-12-23T07:56:42.699Z",
+            "url": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html"
+          },
+          {
+            "title": "Nvidia is trading at a steep discount. I&apos;m not passing up this opportunity",
+            "source": "CNBC Markets",
+            "time": "12.23 16:56",
+            "published": "2026-12-23T07:56:42.699Z",
+            "url": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html"
+          },
+          {
+            "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
+            "source": "CNBC Markets",
+            "time": "12.23 16:56",
+            "published": "2026-12-23T07:56:42.699Z",
+            "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "강세·주목",
+            "reason": "관련 헤드라인 2건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "장 마감 기준 지수·테마 수급과 다음 거래일 체크포인트를 정리했습니다."
       }
     },
     {
