@@ -141,6 +141,146 @@
           "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
         ],
         "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      },
+      "closing": {
+        "updated_at": "2026-12-25T16:58:23+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "KOSPI",
+              "value": "5,246.43 (▲1.80%)"
+            },
+            {
+              "label": "KOSDAQ",
+              "value": "737.23 (▼0.84%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,338.01 (▼0.33%)"
+            }
+          ],
+          "as_of": "2026.12.25 16:58 KST 기준"
+        },
+        "news": [
+          {
+            "title": "월가가 경고한 2027년 투자자가 주의해야 할 '7가지 역설'[빈난새의 빈틈없이 마켓]",
+            "source": "Hankyung 증권",
+            "time": "12.25 16:58",
+            "published": "2026-12-25T07:58:26.603Z",
+            "url": "https://www.hankyung.com/article/202612252228i"
+          },
+          {
+            "title": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격",
+            "source": "Hankyung 증권",
+            "time": "12.25 16:58",
+            "published": "2026-12-25T07:58:26.604Z",
+            "url": "https://www.hankyung.com/article/202612252081i"
+          },
+          {
+            "title": "돈 냄새 맡자마자 움직인 개미들…한 달 만에 23% 뛰었다 [피지컬AI 증시 밸류체인 대해부下]",
+            "source": "Hankyung 증권",
+            "time": "12.25 16:58",
+            "published": "2026-12-25T07:58:26.604Z",
+            "url": "https://www.hankyung.com/article/2026122373096"
+          },
+          {
+            "title": "\"알아서 주식 사줘\" AI 믿고 투자했는데…증권사들만 '함박웃음'",
+            "source": "Hankyung 증권",
+            "time": "12.25 16:58",
+            "published": "2026-12-25T07:58:26.604Z",
+            "url": "https://www.hankyung.com/article/2026122521567"
+          },
+          {
+            "title": "로봇 손가락에 하루 새 20% 급등…울던 부품주의 반전",
+            "source": "Hankyung 증권",
+            "time": "12.25 16:58",
+            "published": "2026-12-25T07:58:26.604Z",
+            "url": "https://www.hankyung.com/article/202612240815i"
+          },
+          {
+            "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
+            "source": "CNBC Markets",
+            "time": "12.25 16:58",
+            "published": "2026-12-25T07:58:26.880Z",
+            "url": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html"
+          },
+          {
+            "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
+            "source": "CNBC Markets",
+            "time": "12.25 16:58",
+            "published": "2026-12-25T07:58:26.880Z",
+            "url": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html"
+          },
+          {
+            "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+            "source": "CNBC Markets",
+            "time": "12.25 16:58",
+            "published": "2026-12-25T07:58:26.880Z",
+            "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html"
+          },
+          {
+            "title": "This beauty giant is back on the &apos;Best Stocks&apos; list. Josh Brown breaks it down",
+            "source": "CNBC Markets",
+            "time": "12.25 16:58",
+            "published": "2026-12-25T07:58:26.880Z",
+            "url": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html"
+          },
+          {
+            "title": "Why the S&P 500 and Nvidia could be headed for new lows",
+            "source": "CNBC Markets",
+            "time": "12.25 16:58",
+            "published": "2026-12-25T07:58:26.880Z",
+            "url": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "장 마감 기준 지수·테마 수급과 다음 거래일 체크포인트를 정리했습니다."
       }
     },
     {
