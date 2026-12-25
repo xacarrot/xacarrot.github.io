@@ -1,6 +1,149 @@
 {
   "briefings": [
     {
+      "date": "2026-12-26",
+      "morning": {
+        "updated_at": "2026-12-26T07:37:54+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "DOW",
+              "value": "50,539.15 (▲3.20%)"
+            },
+            {
+              "label": "NASDAQ",
+              "value": "25,187.15 (▲3.14%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,332.78 (▼0.72%)"
+            }
+          ],
+          "as_of": "2026.12.26 07:37 KST 기준"
+        },
+        "news": [
+          {
+            "title": "2027 글로벌 증시 전망…AI 랠리 다음은?〔뱅가드 분석〕",
+            "source": "Hankyung 증권",
+            "time": "12.26 07:37",
+            "published": "2026-12-25T22:37:54.814Z",
+            "url": "https://www.hankyung.com/article/202612241204i"
+          },
+          {
+            "title": "세종 이전 공식화에도 한은법 개정 난항",
+            "source": "Hankyung 증권",
+            "time": "12.26 07:37",
+            "published": "2026-12-25T22:37:54.815Z",
+            "url": "https://www.hankyung.com/article/2026122523571"
+          },
+          {
+            "title": "605만원 낼 세금이 275만원으로…D-3 '마지막 기회'",
+            "source": "Hankyung 증권",
+            "time": "12.26 07:37",
+            "published": "2026-12-25T22:37:54.815Z",
+            "url": "https://www.hankyung.com/article/2026122523431"
+          },
+          {
+            "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
+            "source": "Hankyung 증권",
+            "time": "12.26 07:37",
+            "published": "2026-12-25T22:37:54.815Z",
+            "url": "https://www.hankyung.com/article/2026122523481"
+          },
+          {
+            "title": "기승전결 모두 반도체…조·방·원은 내려왔다",
+            "source": "Hankyung 증권",
+            "time": "12.26 07:37",
+            "published": "2026-12-25T22:37:54.815Z",
+            "url": "https://www.hankyung.com/article/2026122523741"
+          },
+          {
+            "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
+            "source": "CNBC Markets",
+            "time": "12.26 07:37",
+            "published": "2026-12-25T22:37:55.042Z",
+            "url": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html"
+          },
+          {
+            "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
+            "source": "CNBC Markets",
+            "time": "12.26 07:37",
+            "published": "2026-12-25T22:37:55.042Z",
+            "url": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html"
+          },
+          {
+            "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+            "source": "CNBC Markets",
+            "time": "12.26 07:37",
+            "published": "2026-12-25T22:37:55.042Z",
+            "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html"
+          },
+          {
+            "title": "This beauty giant is back on the &apos;Best Stocks&apos; list. Josh Brown breaks it down",
+            "source": "CNBC Markets",
+            "time": "12.26 07:37",
+            "published": "2026-12-25T22:37:55.042Z",
+            "url": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html"
+          },
+          {
+            "title": "Why the S&P 500 and Nvidia could be headed for new lows",
+            "source": "CNBC Markets",
+            "time": "12.26 07:37",
+            "published": "2026-12-25T22:37:55.042Z",
+            "url": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      }
+    },
+    {
       "date": "2026-12-25",
       "morning": {
         "updated_at": "2026-12-25T07:41:18+09:00",
