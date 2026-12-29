@@ -1,6 +1,149 @@
 {
   "briefings": [
     {
+      "date": "2026-12-30",
+      "morning": {
+        "updated_at": "2026-12-30T07:33:08+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "DOW",
+              "value": "50,455.94 (▲1.32%)"
+            },
+            {
+              "label": "NASDAQ",
+              "value": "24,936.33 (▼0.32%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,331.22 (▼0.38%)"
+            }
+          ],
+          "as_of": "2026.12.30 07:33 KST 기준"
+        },
+        "news": [
+          {
+            "title": "AI 규제·금리 상승에 일제 하락…반도체지수 1.94%↓ [뉴욕증시 브리핑]",
+            "source": "Hankyung 증권",
+            "time": "12.30 07:33",
+            "published": "2026-12-29T22:33:08.990Z",
+            "url": "https://www.hankyung.com/article/2026123097136"
+          },
+          {
+            "title": "美투자 집중도 50년만 최고치…“관건은 AI 수익성”〔모건스탠리 분석〕",
+            "source": "Hankyung 증권",
+            "time": "12.30 07:33",
+            "published": "2026-12-29T22:33:08.990Z",
+            "url": "https://www.hankyung.com/article/202612252200i"
+          },
+          {
+            "title": "고래 싸움에 신난 개미들…주가 74% 폭등에 \"흐뭇한 연말\" [종목+]",
+            "source": "Hankyung 증권",
+            "time": "12.30 07:33",
+            "published": "2026-12-29T22:33:08.990Z",
+            "url": "https://www.hankyung.com/article/2026122988216"
+          },
+          {
+            "title": "'주식 사자니 겁나고 현금 놀리자니 아깝고'…4조 몰린 곳 [분석+]",
+            "source": "Hankyung 증권",
+            "time": "12.30 07:33",
+            "published": "2026-12-29T22:33:08.990Z",
+            "url": "https://www.hankyung.com/article/2026122980286"
+          },
+          {
+            "title": "S&P500 '데드크로스' 발생…美 국채 10년물 연 5.06%로 상승[월가 업&다운]",
+            "source": "Hankyung 증권",
+            "time": "12.30 07:33",
+            "published": "2026-12-29T22:33:08.990Z",
+            "url": "https://www.hankyung.com/article/202612309667i"
+          },
+          {
+            "title": "I&apos;m buying Ferrari stock for a competitive edge few companies can match",
+            "source": "CNBC Markets",
+            "time": "12.30 07:33",
+            "published": "2026-12-29T22:33:09.358Z",
+            "url": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html"
+          },
+          {
+            "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
+            "source": "CNBC Markets",
+            "time": "12.30 07:33",
+            "published": "2026-12-29T22:33:09.358Z",
+            "url": "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html"
+          },
+          {
+            "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+            "source": "CNBC Markets",
+            "time": "12.30 07:33",
+            "published": "2026-12-29T22:33:09.358Z",
+            "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html"
+          },
+          {
+            "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
+            "source": "CNBC Markets",
+            "time": "12.30 07:33",
+            "published": "2026-12-29T22:33:09.358Z",
+            "url": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html"
+          },
+          {
+            "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts&apos; favorite stocks heading into 2027",
+            "source": "CNBC Markets",
+            "time": "12.30 07:33",
+            "published": "2026-12-29T22:33:09.358Z",
+            "url": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      }
+    },
+    {
       "date": "2026-12-29",
       "morning": {
         "updated_at": "2026-12-29T07:40:45+09:00",
