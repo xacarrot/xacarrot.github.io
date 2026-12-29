@@ -141,6 +141,146 @@
           "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
         ],
         "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      },
+      "closing": {
+        "updated_at": "2026-12-29T17:03:24+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "KOSPI",
+              "value": "5,238.44 (▼0.98%)"
+            },
+            {
+              "label": "KOSDAQ",
+              "value": "761.80 (▲0.34%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,329.61 (▼0.50%)"
+            }
+          ],
+          "as_of": "2026.12.29 17:03 KST 기준"
+        },
+        "news": [
+          {
+            "title": "전쟁에도 오른 코스피…\"쿠바공습, 이란 전쟁과는 달라\"",
+            "source": "Hankyung 증권",
+            "time": "12.29 17:03",
+            "published": "2026-12-29T08:03:28.331Z",
+            "url": "https://www.hankyung.com/article/202612298601i"
+          },
+          {
+            "title": "'안철수도 웃겠네'…7거래일 만에 67% 폭등하더니 '급제동'",
+            "source": "Hankyung 증권",
+            "time": "12.29 17:03",
+            "published": "2026-12-29T08:03:28.332Z",
+            "url": "https://www.hankyung.com/article/2026122987987"
+          },
+          {
+            "title": "개인 매수에 5200 회복한 코스피…코스닥도 3%대↑",
+            "source": "Hankyung 증권",
+            "time": "12.29 17:03",
+            "published": "2026-12-29T08:03:28.332Z",
+            "url": "https://www.hankyung.com/article/2026122988096"
+          },
+          {
+            "title": "위축된 기업 자금조달…올해 회사채 발행 33% 줄었다",
+            "source": "Hankyung 증권",
+            "time": "12.29 17:03",
+            "published": "2026-12-29T08:03:28.332Z",
+            "url": "https://www.hankyung.com/article/202612298789i"
+          },
+          {
+            "title": "정부, 재생에너지 전력망 확대 추진에…태양광株 '불기둥'",
+            "source": "Hankyung 증권",
+            "time": "12.29 17:03",
+            "published": "2026-12-29T08:03:28.332Z",
+            "url": "https://www.hankyung.com/article/202612298585i"
+          },
+          {
+            "title": "Tuesday&apos;s big stock stories: What’s likely to move the market in the next trading session",
+            "source": "CNBC Markets",
+            "time": "12.29 17:03",
+            "published": "2026-12-29T08:03:28.501Z",
+            "url": "https://www.cnbc.com/2026/12/28/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+          },
+          {
+            "title": "Two travel stocks on Josh Brown&apos;s list are giving investors a new buying opportunity into 2027",
+            "source": "CNBC Markets",
+            "time": "12.29 17:03",
+            "published": "2026-12-29T08:03:28.501Z",
+            "url": "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html"
+          },
+          {
+            "title": "Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research",
+            "source": "CNBC Markets",
+            "time": "12.29 17:03",
+            "published": "2026-12-29T08:03:28.501Z",
+            "url": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html"
+          },
+          {
+            "title": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
+            "source": "CNBC Markets",
+            "time": "12.29 17:03",
+            "published": "2026-12-29T08:03:28.501Z",
+            "url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html"
+          },
+          {
+            "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+            "source": "CNBC Markets",
+            "time": "12.29 17:03",
+            "published": "2026-12-29T08:03:28.501Z",
+            "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "장 마감 기준 지수·테마 수급과 다음 거래일 체크포인트를 정리했습니다."
       }
     },
     {
