@@ -141,6 +141,146 @@
           "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
         ],
         "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      },
+      "closing": {
+        "updated_at": "2026-12-31T17:01:38+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "KOSPI",
+              "value": "5,177.80 (▲0.08%)"
+            },
+            {
+              "label": "KOSDAQ",
+              "value": "779.11 (▲4.68%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,330.03 (▼0.24%)"
+            }
+          ],
+          "as_of": "2026.12.31 17:01 KST 기준"
+        },
+        "news": [
+          {
+            "title": "AI株에 밀리고 양자컴 위협까지…비트코인 눈높이 낮춘 전문가들",
+            "source": "Hankyung 증권",
+            "time": "12.31 17:01",
+            "published": "2026-12-31T08:01:42.271Z",
+            "url": "https://www.hankyung.com/article/202612313563i"
+          },
+          {
+            "title": "조방원·반도체 다음은…내년 증시 키울 주도주는 어디?",
+            "source": "Hankyung 증권",
+            "time": "12.31 17:01",
+            "published": "2026-12-31T08:01:42.272Z",
+            "url": "https://www.hankyung.com/article/202612313712i"
+          },
+          {
+            "title": "황성엽 금투협회장 \"'줄탁동시'로 기업 성장·국민 자산 증식 선순환\"",
+            "source": "Hankyung 증권",
+            "time": "12.31 17:01",
+            "published": "2026-12-31T08:01:42.272Z",
+            "url": "https://www.hankyung.com/article/2026123137216"
+          },
+          {
+            "title": "외국인들, 올해 마지막주에 2차전지 종목 대거 매수…삼성SDI '픽'",
+            "source": "Hankyung 증권",
+            "time": "12.31 17:01",
+            "published": "2026-12-31T08:01:42.272Z",
+            "url": "https://www.hankyung.com/article/202612313654i"
+          },
+          {
+            "title": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파",
+            "source": "Hankyung 증권",
+            "time": "12.31 17:01",
+            "published": "2026-12-31T08:01:42.272Z",
+            "url": "https://www.hankyung.com/article/202612313684i"
+          },
+          {
+            "title": "Thursday&apos;s big stock stories: What’s likely to move the market in the next trading session",
+            "source": "CNBC Markets",
+            "time": "12.31 17:01",
+            "published": "2026-12-31T08:01:42.512Z",
+            "url": "https://www.cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html"
+          },
+          {
+            "title": "The market is shifting away from growth stocks. Here&apos;s what to watch in 2027",
+            "source": "CNBC Markets",
+            "time": "12.31 17:01",
+            "published": "2026-12-31T08:01:42.512Z",
+            "url": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html"
+          },
+          {
+            "title": "Bank of America&apos;s Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
+            "source": "CNBC Markets",
+            "time": "12.31 17:01",
+            "published": "2026-12-31T08:01:42.512Z",
+            "url": "https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html"
+          },
+          {
+            "title": "I&apos;m buying Ferrari stock for a competitive edge few companies can match",
+            "source": "CNBC Markets",
+            "time": "12.31 17:01",
+            "published": "2026-12-31T08:01:42.512Z",
+            "url": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html"
+          },
+          {
+            "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
+            "source": "CNBC Markets",
+            "time": "12.31 17:01",
+            "published": "2026-12-31T08:01:42.512Z",
+            "url": "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "장 마감 기준 지수·테마 수급과 다음 거래일 체크포인트를 정리했습니다."
       }
     },
     {
