@@ -1,6 +1,149 @@
 {
   "briefings": [
     {
+      "date": "2027-01-02",
+      "morning": {
+        "updated_at": "2027-01-02T07:34:14+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "DOW",
+              "value": "49,520.78 (▼1.17%)"
+            },
+            {
+              "label": "NASDAQ",
+              "value": "24,493.17 (▼2.14%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,326.80 (▼0.48%)"
+            }
+          ],
+          "as_of": "2027.01.02 07:34 KST 기준"
+        },
+        "news": [
+          {
+            "title": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
+            "source": "Hankyung 증권",
+            "time": "01.02 07:34",
+            "published": "2027-01-01T22:34:17.535Z",
+            "url": "https://www.hankyung.com/article/202701014911i"
+          },
+          {
+            "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
+            "source": "Hankyung 증권",
+            "time": "01.02 07:34",
+            "published": "2027-01-01T22:34:17.536Z",
+            "url": "https://www.hankyung.com/article/2026123130196"
+          },
+          {
+            "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
+            "source": "Hankyung 증권",
+            "time": "01.02 07:34",
+            "published": "2027-01-01T22:34:17.536Z",
+            "url": "https://www.hankyung.com/article/202701015116i"
+          },
+          {
+            "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은",
+            "source": "Hankyung 증권",
+            "time": "01.02 07:34",
+            "published": "2027-01-01T22:34:17.536Z",
+            "url": "https://www.hankyung.com/article/202701014872i"
+          },
+          {
+            "title": "택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락",
+            "source": "Hankyung 증권",
+            "time": "01.02 07:34",
+            "published": "2027-01-01T22:34:17.536Z",
+            "url": "https://www.hankyung.com/article/202701014830i"
+          },
+          {
+            "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+            "source": "CNBC Markets",
+            "time": "01.02 07:34",
+            "published": "2027-01-01T22:34:17.809Z",
+            "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html"
+          },
+          {
+            "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
+            "source": "CNBC Markets",
+            "time": "01.02 07:34",
+            "published": "2027-01-01T22:34:17.809Z",
+            "url": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html"
+          },
+          {
+            "title": "Josh Brown says this &apos;toll booth&apos; stock is breaking out right as 2026 wraps up",
+            "source": "CNBC Markets",
+            "time": "01.02 07:34",
+            "published": "2027-01-01T22:34:17.809Z",
+            "url": "https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html"
+          },
+          {
+            "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+            "source": "CNBC Markets",
+            "time": "01.02 07:34",
+            "published": "2027-01-01T22:34:17.809Z",
+            "url": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html"
+          },
+          {
+            "title": "Thursday&apos;s big stock stories: What’s likely to move the market in the next trading session",
+            "source": "CNBC Markets",
+            "time": "01.02 07:34",
+            "published": "2027-01-01T22:34:17.809Z",
+            "url": "https://www.cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "강세·주목",
+            "reason": "관련 헤드라인 2건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      }
+    },
+    {
       "date": "2027-01-01",
       "morning": {
         "updated_at": "2027-01-01T07:36:59+09:00",
