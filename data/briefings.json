@@ -141,6 +141,146 @@
           "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
         ],
         "editor_note": "오전장 출발 전 글로벌 지수·환율과 주요 이슈를 점검합니다."
+      },
+      "closing": {
+        "updated_at": "2027-01-02T16:44:21+09:00",
+        "market": {
+          "items": [
+            {
+              "label": "KOSPI",
+              "value": "5,177.80 (▲0.08%)"
+            },
+            {
+              "label": "KOSDAQ",
+              "value": "779.11 (▲4.68%)"
+            },
+            {
+              "label": "USD/KRW",
+              "value": "1,326.80 (▼0.48%)"
+            }
+          ],
+          "as_of": "2027.01.02 16:44 KST 기준"
+        },
+        "news": [
+          {
+            "title": "병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인]",
+            "source": "Hankyung 증권",
+            "time": "01.02 16:44",
+            "published": "2027-01-02T07:44:25.453Z",
+            "url": "https://www.hankyung.com/article/2026123131516"
+          },
+          {
+            "title": "\"올해 투자자의 필승 전략 10가지…AI도 거품 아냐\" [BoA 분석]",
+            "source": "Hankyung 증권",
+            "time": "01.02 16:44",
+            "published": "2027-01-02T07:44:25.453Z",
+            "url": "https://www.hankyung.com/article/202612313670i"
+          },
+          {
+            "title": "산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상",
+            "source": "Hankyung 증권",
+            "time": "01.02 16:44",
+            "published": "2027-01-02T07:44:25.453Z",
+            "url": "https://www.hankyung.com/article/202612313059i"
+          },
+          {
+            "title": "\"이런 종목도 있어?\"…고수들이 한달만에 '130% 수익률' 챙긴 비결 [액티브 ETF로 보는 최신 트렌드]",
+            "source": "Hankyung 증권",
+            "time": "01.02 16:44",
+            "published": "2027-01-02T07:44:25.453Z",
+            "url": "https://www.hankyung.com/article/202612313423i"
+          },
+          {
+            "title": "美 빅테크보다 훨씬 싸다…새해 중국株 눈여겨봐야 하는 이유",
+            "source": "Hankyung 증권",
+            "time": "01.02 16:44",
+            "published": "2027-01-02T07:44:25.454Z",
+            "url": "https://www.hankyung.com/article/202612313822i"
+          },
+          {
+            "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+            "source": "CNBC Markets",
+            "time": "01.02 16:44",
+            "published": "2027-01-02T07:44:25.644Z",
+            "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html"
+          },
+          {
+            "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
+            "source": "CNBC Markets",
+            "time": "01.02 16:44",
+            "published": "2027-01-02T07:44:25.644Z",
+            "url": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html"
+          },
+          {
+            "title": "Josh Brown says this &apos;toll booth&apos; stock is breaking out right as 2026 wraps up",
+            "source": "CNBC Markets",
+            "time": "01.02 16:44",
+            "published": "2027-01-02T07:44:25.644Z",
+            "url": "https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html"
+          },
+          {
+            "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+            "source": "CNBC Markets",
+            "time": "01.02 16:44",
+            "published": "2027-01-02T07:44:25.644Z",
+            "url": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html"
+          },
+          {
+            "title": "Thursday&apos;s big stock stories: What’s likely to move the market in the next trading session",
+            "source": "CNBC Markets",
+            "time": "01.02 16:44",
+            "published": "2027-01-02T07:44:25.644Z",
+            "url": "https://www.cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html"
+          }
+        ],
+        "themes": [
+          {
+            "name": "반도체",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "삼성전자",
+              "SK하이닉스",
+              "한미반도체"
+            ]
+          },
+          {
+            "name": "AI",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "SK하이닉스",
+              "HD현대일렉트릭",
+              "네이버"
+            ]
+          },
+          {
+            "name": "자동차",
+            "status": "관찰",
+            "reason": "관련 헤드라인 1건 포착 — 수급 및 정책 모멘텀 점검",
+            "stocks": [
+              "현대차",
+              "기아",
+              "현대모비스"
+            ]
+          },
+          {
+            "name": "조선",
+            "status": "보합",
+            "reason": "단독 헤드라인 노출 제한 — 전일 수급·실적 기준 유지",
+            "stocks": [
+              "HD한국조선해양",
+              "HD현대중공업",
+              "한화오션"
+            ]
+          }
+        ],
+        "watchlist": [
+          "KOSPI·KOSDAQ 외국인/기관 순매수 연속성",
+          "USD/KRW 환율 레벨 및 수출주 마진 영향",
+          "반도체·AI·자동차·조선 섹터 내 거래대금 상위 종목"
+        ],
+        "editor_note": "장 마감 기준 지수·테마 수급과 다음 거래일 체크포인트를 정리했습니다."
       }
     },
     {
